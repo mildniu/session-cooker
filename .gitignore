@@ -1,0 +1,8 @@
+node_modules/
+dist/
+app
+collector
+data/
+.env
+.bun/
+coverage/
